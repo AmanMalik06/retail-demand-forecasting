@@ -1,0 +1,13 @@
+product_id,product_name,category,price
+P01,Whole Milk 2L,Dairy,1.65
+P02,Sourdough Loaf,Bakery,2.4
+P03,Bananas (bunch),Produce,1.1
+P04,Free Range Eggs 6pk,Dairy,2.1
+P05,Vanilla Ice Cream 1L,Frozen,3.5
+P06,Tomato Soup,Grocery,0.95
+P07,Sparkling Water 6pk,Drinks,2.8
+P08,BBQ Sausages,Meat,3.25
+P09,Mince Pies 6pk,Bakery,2.0
+P10,Ground Coffee 227g,Grocery,4.5
+P11,Olive Oil 500ml,Grocery,5.25
+P12,Lemon Sorbet,Frozen,2.75

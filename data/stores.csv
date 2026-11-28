@@ -1,0 +1,7 @@
+store_id,city,store_type,open_date
+S01,Leeds,Large,2020-05-01
+S02,Leeds,Express,2019-03-01
+S03,Manchester,Large,2018-09-01
+S04,York,Medium,2021-02-01
+S05,Sheffield,Medium,2023-04-15
+S06,Bradford,Express,2020-11-01
